@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+.DS_Store
+.env
+.env.local
+.env.*.local
+*.log
+
+# IDE
+.idea
+.vscode
+
+# Playwright artifacts (later)
+playwright-report
+test-results
